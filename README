@@ -1,0 +1,131 @@
+# 🎤 IELTS Speaking Feedback Tool AI
+
+Một công cụ AI hỗ trợ luyện IELTS Speaking với khả năng:
+- Chấm điểm như giám khảo IELTS thật
+- Phân tích Pronunciation + Linking Sounds
+- Hiển thị IPA từ điển Oxford
+- Sửa Grammar & Vocabulary bằng AI
+- Feedback hoàn toàn bằng tiếng Việt
+- Gợi ý câu trả lời Band 7+ / 8+
+
+---
+
+# 🚀 Demo
+
+👉 Live Demo:
+
+https://hoand-bot.github.io/Feedback-DC-Speaking/IELTS_Speaking_Feedback_Tool.html
+
+---
+
+# ✨ Features
+
+## 🎙️ Speaking Recorder
+- Ghi âm trực tiếp trên trình duyệt
+- Upload file audio
+- Speech-to-Text bằng AI
+
+---
+
+## 🧠 IELTS AI Examiner
+Đánh giá theo 4 tiêu chí IELTS chính thức:
+
+| Criterion | Description |
+|---|---|
+| Fluency & Coherence | Độ trôi chảy và mạch lạc |
+| Lexical Resource | Từ vựng |
+| Grammatical Range & Accuracy | Ngữ pháp |
+| Pronunciation | Phát âm |
+
+---
+
+## 🔥 Pronunciation Analysis
+- Kiểm tra lỗi phát âm
+- Phân tích nối âm (linking sounds)
+- Word stress
+- Ending sounds
+- Native pronunciation tips
+
+Ví dụ:
+
+| Word | IPA | Issue |
+|---|---|---|
+| convenient | /kənˈviː.ni.ənt/ | Sai trọng âm |
+| comfortable | /ˈkʌm.fə.tə.bəl/ | Thiếu âm /tə/ |
+
+---
+
+## 📚 Oxford IPA Dictionary
+Tích hợp:
+- Oxford Dictionary API
+- IPA transcription
+- Native pronunciation
+- Stress visualization
+
+---
+
+## ✍️ Grammar Correction
+AI sẽ:
+- Highlight lỗi sai
+- Sửa câu tự nhiên hơn
+- Giải thích bằng tiếng Việt
+
+Ví dụ:
+
+❌ because it very convenient
+
+✅ because it is very convenient
+
+---
+
+## 💎 Vocabulary Upgrade
+Đề xuất từ vựng band cao hơn:
+
+| Basic | Advanced |
+|---|---|
+| very good | excellent |
+| important | crucial |
+| many | numerous |
+
+---
+
+## 📈 IELTS Band Estimation
+
+Ví dụ kết quả:
+
+| Criterion | Band |
+|---|---|
+| Fluency | 6.5 |
+| Vocabulary | 6.0 |
+| Grammar | 5.5 |
+| Pronunciation | 6.0 |
+| Overall | 6.0 |
+
+---
+
+# 🖥️ UI Preview
+
+## Main Interface
+- Recorder
+- Transcript
+- Grammar Feedback
+- Pronunciation Analysis
+- IELTS Band Score
+- Suggested Band 7+ Answer
+
+---
+
+# 🏗️ Project Structure
+
+```bash
+/project
+│
+├── index.html
+├── style.css
+├── app.js
+├── recorder.js
+├── pronunciation.js
+├── grammar.js
+├── openai.js
+├── oxford.js
+└── server.js
