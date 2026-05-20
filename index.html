@@ -1,0 +1,172 @@
+
+---
+
+# index.html
+
+```html
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>IELTS Speaking Feedback Tool</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <div class="container">
+
+    <header>
+      <h1>🎤 IELTS Speaking Feedback Tool</h1>
+      <p>AI chấm IELTS Speaking bằng tiếng Việt</p>
+    </header>
+
+    <!-- RECORD SECTION -->
+
+    <section class="card">
+      <h2>🎙️ Ghi âm Speaking</h2>
+
+      <button id="recordBtn">Start Recording</button>
+
+      <p id="recordingStatus">Ready...</p>
+    </section>
+
+    <!-- TRANSCRIPT -->
+
+    <section class="card">
+      <h2>📄 Transcript</h2>
+
+      <textarea id="transcript">
+I take buses from time to time, especially when I want to save money, but otherwise I prefer using my motorbike because it very convenient and comfortable.
+      </textarea>
+    </section>
+
+    <!-- GRAMMAR -->
+
+    <section class="card">
+      <h2>❌ Grammar Correction</h2>
+
+      <div id="grammarFeedback">
+        <p>
+          because it <span class="error">very</span> convenient
+        </p>
+
+        <p class="suggestion">
+          ✅ because it <strong>is</strong> very convenient
+        </p>
+      </div>
+    </section>
+
+    <!-- VOCAB -->
+
+    <section class="card">
+      <h2>📚 Vocabulary Suggestions</h2>
+
+      <ul>
+        <li>very convenient → extremely convenient</li>
+        <li>save money → cut transportation costs</li>
+      </ul>
+    </section>
+
+    <!-- IPA -->
+
+    <section class="card">
+      <h2>🔊 IPA & Pronunciation</h2>
+
+      <table>
+        <tr>
+          <th>Word</th>
+          <th>IPA</th>
+          <th>Issue</th>
+        </tr>
+
+        <tr>
+          <td>convenient</td>
+          <td>/kənˈviː.ni.ənt/</td>
+          <td>Thiếu stress âm 2</td>
+        </tr>
+
+        <tr>
+          <td>comfortable</td>
+          <td>/ˈkʌm.fə.tə.bəl/</td>
+          <td>Đọc sai ending sound</td>
+        </tr>
+      </table>
+    </section>
+
+    <!-- LINKING -->
+
+    <section class="card">
+      <h2>🔗 Linking Sounds</h2>
+
+      <div class="linking">
+        take buses<span>_from</span> time<span>_to</span> time
+      </div>
+    </section>
+
+    <!-- BAND -->
+
+    <section class="card">
+      <h2>📊 IELTS Band Scores</h2>
+
+      <div class="score-grid">
+
+        <div class="score-box">
+          <h3>Fluency</h3>
+          <p>6.5</p>
+        </div>
+
+        <div class="score-box">
+          <h3>Vocabulary</h3>
+          <p>6.0</p>
+        </div>
+
+        <div class="score-box">
+          <h3>Grammar</h3>
+          <p>5.5</p>
+        </div>
+
+        <div class="score-box">
+          <h3>Pronunciation</h3>
+          <p>6.0</p>
+        </div>
+
+      </div>
+
+      <div class="overall">
+        Overall Band: <strong>6.0</strong>
+      </div>
+    </section>
+
+    <!-- FEEDBACK -->
+
+    <section class="card">
+      <h2>🤖 AI Feedback</h2>
+
+      <p>
+        Bạn có khả năng diễn đạt khá tự nhiên, tuy nhiên vẫn còn một số lỗi ngữ pháp cơ bản như thiếu động từ “to be”.
+      </p>
+
+      <p>
+        Về phát âm, bạn cần chú ý hơn đến stress và ending sounds để cải thiện Pronunciation.
+      </p>
+    </section>
+
+    <!-- BAND 7 -->
+
+    <section class="card">
+      <h2>✨ Suggested Band 7+ Answer</h2>
+
+      <div class="band7">
+        I occasionally use buses, particularly when I want to reduce transportation expenses. However, in most situations, I prefer riding my motorbike because it is far more convenient and comfortable.
+      </div>
+    </section>
+
+  </div>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
